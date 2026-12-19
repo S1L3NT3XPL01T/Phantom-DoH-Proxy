@@ -70,7 +70,7 @@
 
 ## 👨‍💻 Developer
 
-**Created with ❤️ by Amirprx3**
+**Created with ❤️ by S1L3NT3XPL01T**
 
 
 > "Providing privacy and speed for everyone."
